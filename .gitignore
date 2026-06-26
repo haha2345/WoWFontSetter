@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+*.tmp
+*.log
+*.zip
+*.exe
+WoWFontSetter.ini
+fonts/_backup_wow_font_tool_*
+assets/_backup_wow_font_tool_*
+_backup_wow_font_tool_*
